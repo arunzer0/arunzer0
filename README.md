@@ -9,6 +9,7 @@ I'm an application security leader in London, with more than 12 years across sof
 ### What I work on
 
 - **Securing AI features:** prompt injection, input validation and safe API design
+- **AI agents for security work:** faster threat modelling, code-level security reviews and checks on LLM integrations
 - **Secure design:** threat modelling and security design reviews
 - **Security testing:** bug bounty and third-party penetration testing programmes
 - **Training:** security sessions for analysts and engineers across EMEA, and mentoring security champions
