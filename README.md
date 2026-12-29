@@ -18,6 +18,7 @@ I'm an application security leader in London, with more than 12 years across sof
 
 | Project | What it does | Language |
 | --- | --- | --- |
+| **[simple-pqc-scanner](https://github.com/arunzer0/simple-pqc-scanner)** | Tells you whether a website is ready for quantum computers. Runs on Windows, macOS and Linux | Python |
 | [swagger-unauth-testing-tool](https://github.com/arunzer0/swagger-unauth-testing-tool) | Calls every endpoint in a swagger.json without signing in, to show what should have been protected | Python |
 | [swagger-ui-checker](https://github.com/arunzer0/swagger-ui-checker) | Finds Swagger UI pages left open in production | Python |
 | [owasp2021](https://github.com/arunzer0/owasp2021) | ASP.NET Core examples for the OWASP Top 10 | C# |
